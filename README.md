@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/joshi-07/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/joshi-07/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/joshi-07/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/joshi-07/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -490,4 +491,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/joshi-07/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/joshi-07/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
